@@ -93,6 +93,63 @@ section h3 {
   font-size: 16px;
 }
 
+.participants {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #ddd;
+}
+
+.participants h5 {
+  margin-bottom: 8px;
+  color: #1a237e;
+  font-size: 14px;
+}
+
+.participants-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: #555;
+}
+
+.participants-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+  overflow-wrap: anywhere;
+}
+
+.participants-list li span {
+  min-width: 0;
+}
+
+.delete-participant {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 15px;
+  line-height: 26px;
+  background: #c62828;
+}
+
+.delete-participant:hover {
+  background: #9f1f1f;
+}
+
+.delete-participant:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.no-participants {
+  color: #777;
+  font-style: italic;
+}
+
 button {
   background-color: #1a237e;
   color: white;
